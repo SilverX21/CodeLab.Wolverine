@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="CodeLab.Wolverine.Api/CodeLab.Wolverine.Api.csproj" />
+  <Project Path="CodeLab.Wolverine.AppHost/CodeLab.Wolverine.AppHost.csproj" />
+  <Project Path="CodeLab.Wolverine.ServiceDefaults/CodeLab.Wolverine.ServiceDefaults.csproj" />
+</Solution>

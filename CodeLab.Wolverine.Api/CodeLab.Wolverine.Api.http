@@ -1,0 +1,6 @@
+@CodeLab.Wolverine.Api_HostAddress = http://localhost:5208
+
+GET {{CodeLab.Wolverine.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
